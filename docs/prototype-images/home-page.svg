@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="820" viewBox="0 0 1200 820">
+  <rect width="1200" height="820" fill="#f5f8fb"/>
+  <rect x="40" y="30" width="1120" height="70" rx="8" fill="#1f5f8b"/>
+  <text x="70" y="75" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="#ffffff">SkiGearMall 滑雪装备商城</text>
+  <rect x="475" y="48" width="320" height="34" rx="17" fill="#ffffff"/>
+  <text x="500" y="70" font-family="Arial, sans-serif" font-size="15" fill="#789">搜索滑雪板 / 雪镜 / 滑雪服</text>
+  <text x="835" y="72" font-family="Arial, sans-serif" font-size="17" fill="#ffffff">首页　分类　登录/注册　购物车</text>
+
+  <rect x="40" y="120" width="1120" height="230" rx="10" fill="#dbeefa" stroke="#b9d8ea"/>
+  <text x="90" y="190" font-family="Arial, sans-serif" font-size="40" font-weight="700" fill="#163b55">专业滑雪装备一站购齐</text>
+  <text x="92" y="235" font-family="Arial, sans-serif" font-size="22" fill="#345">滑雪板、雪服、头盔护具、雪镜、手套等精选装备</text>
+  <rect x="92" y="270" width="150" height="44" rx="22" fill="#1f5f8b"/>
+  <text x="123" y="298" font-family="Arial, sans-serif" font-size="18" fill="#fff">立即选购</text>
+  <circle cx="940" cy="235" r="78" fill="#ffffff" opacity="0.9"/>
+  <path d="M875 245 C915 190 970 180 1020 220" fill="none" stroke="#1f5f8b" stroke-width="12" stroke-linecap="round"/>
+  <path d="M875 277 L1025 277" stroke="#1f5f8b" stroke-width="9" stroke-linecap="round"/>
+
+  <text x="50" y="395" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#222">商品分类</text>
+  <g font-family="Arial, sans-serif" font-size="18" fill="#1f5f8b">
+    <rect x="50" y="420" width="160" height="56" rx="8" fill="#ffffff" stroke="#c9d8e2"/>
+    <text x="100" y="455">滑雪板</text>
+    <rect x="230" y="420" width="160" height="56" rx="8" fill="#ffffff" stroke="#c9d8e2"/>
+    <text x="280" y="455">滑雪服</text>
+    <rect x="410" y="420" width="160" height="56" rx="8" fill="#ffffff" stroke="#c9d8e2"/>
+    <text x="455" y="455">头盔护具</text>
+    <rect x="590" y="420" width="160" height="56" rx="8" fill="#ffffff" stroke="#c9d8e2"/>
+    <text x="650" y="455">雪镜</text>
+    <rect x="770" y="420" width="160" height="56" rx="8" fill="#ffffff" stroke="#c9d8e2"/>
+    <text x="830" y="455">手套</text>
+  </g>
+
+  <text x="50" y="535" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#222">热门推荐</text>
+  <g font-family="Arial, sans-serif">
+    <rect x="50" y="560" width="250" height="210" rx="8" fill="#fff" stroke="#d7e0e6"/>
+    <rect x="70" y="580" width="210" height="105" rx="6" fill="#e7f1f7"/>
+    <text x="88" y="720" font-size="19" font-weight="700" fill="#222">All Mountain 滑雪板</text>
+    <text x="88" y="750" font-size="20" fill="#d83b01">￥1999.00</text>
+
+    <rect x="330" y="560" width="250" height="210" rx="8" fill="#fff" stroke="#d7e0e6"/>
+    <rect x="350" y="580" width="210" height="105" rx="6" fill="#e7f1f7"/>
+    <text x="368" y="720" font-size="19" font-weight="700" fill="#222">防风保暖滑雪服</text>
+    <text x="368" y="750" font-size="20" fill="#d83b01">￥899.00</text>
+
+    <rect x="610" y="560" width="250" height="210" rx="8" fill="#fff" stroke="#d7e0e6"/>
+    <rect x="630" y="580" width="210" height="105" rx="6" fill="#e7f1f7"/>
+    <text x="648" y="720" font-size="19" font-weight="700" fill="#222">高清防雾雪镜</text>
+    <text x="648" y="750" font-size="20" fill="#d83b01">￥299.00</text>
+
+    <rect x="890" y="560" width="250" height="210" rx="8" fill="#fff" stroke="#d7e0e6"/>
+    <rect x="910" y="580" width="210" height="105" rx="6" fill="#e7f1f7"/>
+    <text x="928" y="720" font-size="19" font-weight="700" fill="#222">安全滑雪头盔</text>
+    <text x="928" y="750" font-size="20" fill="#d83b01">￥459.00</text>
+  </g>
+</svg>

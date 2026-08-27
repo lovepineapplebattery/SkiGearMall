@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="820" viewBox="0 0 1200 820">
+  <rect width="1200" height="820" fill="#f6f8fa"/>
+  <rect x="40" y="30" width="1120" height="62" rx="8" fill="#1f5f8b"/>
+  <text x="70" y="68" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#fff">商品列表 / 商品详情</text>
+  <rect x="760" y="45" width="260" height="30" rx="15" fill="#fff"/>
+  <text x="780" y="65" font-family="Arial, sans-serif" font-size="14" fill="#789">搜索商品</text>
+
+  <rect x="40" y="118" width="530" height="650" rx="10" fill="#fff" stroke="#d7e0e6"/>
+  <text x="70" y="160" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#222">商品列表页</text>
+  <rect x="70" y="185" width="470" height="72" rx="6" fill="#edf5fa"/>
+  <text x="90" y="217" font-family="Arial, sans-serif" font-size="16" fill="#333">分类：全部 v　价格：最低 - 最高</text>
+  <text x="90" y="245" font-family="Arial, sans-serif" font-size="16" fill="#333">排序：综合　价格升序　价格降序　销量优先</text>
+
+  <g font-family="Arial, sans-serif">
+    <rect x="70" y="285" width="210" height="190" rx="8" fill="#fff" stroke="#cbd9e2"/>
+    <rect x="90" y="305" width="170" height="82" rx="6" fill="#e5eef4"/>
+    <text x="92" y="415" font-size="18" font-weight="700" fill="#222">专业滑雪板</text>
+    <text x="92" y="442" font-size="18" fill="#d83b01">￥1999.00</text>
+    <text x="190" y="442" font-size="14" fill="#666">库存 35</text>
+
+    <rect x="310" y="285" width="210" height="190" rx="8" fill="#fff" stroke="#cbd9e2"/>
+    <rect x="330" y="305" width="170" height="82" rx="6" fill="#e5eef4"/>
+    <text x="332" y="415" font-size="18" font-weight="700" fill="#222">保暖滑雪服</text>
+    <text x="332" y="442" font-size="18" fill="#d83b01">￥899.00</text>
+    <text x="430" y="442" font-size="14" fill="#666">库存 58</text>
+
+    <rect x="70" y="500" width="210" height="190" rx="8" fill="#fff" stroke="#cbd9e2"/>
+    <rect x="90" y="520" width="170" height="82" rx="6" fill="#e5eef4"/>
+    <text x="92" y="630" font-size="18" font-weight="700" fill="#222">防雾雪镜</text>
+    <text x="92" y="657" font-size="18" fill="#d83b01">￥299.00</text>
+    <text x="190" y="657" font-size="14" fill="#666">库存 86</text>
+
+    <rect x="310" y="500" width="210" height="190" rx="8" fill="#fff" stroke="#cbd9e2"/>
+    <rect x="330" y="520" width="170" height="82" rx="6" fill="#e5eef4"/>
+    <text x="332" y="630" font-size="18" font-weight="700" fill="#222">安全头盔</text>
+    <text x="332" y="657" font-size="18" fill="#d83b01">￥459.00</text>
+    <text x="430" y="657" font-size="14" fill="#666">库存 41</text>
+  </g>
+
+  <rect x="630" y="118" width="530" height="650" rx="10" fill="#fff" stroke="#d7e0e6"/>
+  <text x="660" y="160" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#222">商品详情页</text>
+  <rect x="660" y="195" width="210" height="210" rx="8" fill="#e5eef4" stroke="#cbd9e2"/>
+  <text x="720" y="305" font-family="Arial, sans-serif" font-size="20" fill="#61798a">商品主图</text>
+
+  <text x="910" y="215" font-family="Arial, sans-serif" font-size="26" font-weight="700" fill="#222">专业滑雪板</text>
+  <text x="912" y="260" font-family="Arial, sans-serif" font-size="18" fill="#555">品牌：SnowPro</text>
+  <text x="912" y="292" font-family="Arial, sans-serif" font-size="18" fill="#555">分类：滑雪板</text>
+  <text x="912" y="330" font-family="Arial, sans-serif" font-size="24" fill="#d83b01">￥1999.00</text>
+  <text x="912" y="368" font-family="Arial, sans-serif" font-size="18" fill="#555">库存：35　规格：成人 / 160cm</text>
+  <rect x="912" y="392" width="130" height="36" rx="4" fill="#f4f6f8" stroke="#cbd9e2"/>
+  <text x="935" y="416" font-family="Arial, sans-serif" font-size="17" fill="#222">-　1　+</text>
+  <rect x="660" y="450" width="190" height="46" rx="6" fill="#1f5f8b"/>
+  <text x="704" y="480" font-family="Arial, sans-serif" font-size="18" fill="#fff">加入购物车</text>
+  <rect x="875" y="450" width="160" height="46" rx="6" fill="#d83b01"/>
+  <text x="919" y="480" font-family="Arial, sans-serif" font-size="18" fill="#fff">立即购买</text>
+
+  <rect x="660" y="535" width="460" height="150" rx="6" fill="#f8fafc" stroke="#d7e0e6"/>
+  <text x="685" y="570" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#222">商品详情</text>
+  <text x="685" y="606" font-family="Arial, sans-serif" font-size="16" fill="#555">适合全山地滑行，稳定性强，适用于中高级滑雪爱好者。</text>
+  <text x="685" y="636" font-family="Arial, sans-serif" font-size="16" fill="#555">参数：长度 160cm，硬度中等，核心材料为轻量木芯。</text>
+</svg>
