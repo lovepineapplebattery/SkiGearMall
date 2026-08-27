@@ -15,4 +15,6 @@ public interface OrderService {
     void pay(Long userId, Long id);
 
     void cancel(Long userId, Long id);
+
+    void confirmReceive(Long userId, Long id);
 }

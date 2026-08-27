@@ -15,4 +15,6 @@ public interface AddressService {
     void delete(Long userId, Long id);
 
     UserAddress get(Long userId, Long id);
+
+    void setDefault(Long userId, Long id);
 }

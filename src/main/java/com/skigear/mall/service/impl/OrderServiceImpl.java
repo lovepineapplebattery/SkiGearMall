@@ -81,6 +81,7 @@ public class OrderServiceImpl implements OrderService {
         order.setTotalAmount(total);
         order.setPayAmount(total);
         orderMapper.updateAmount(order);
+        cartMapper.deleteOrderedItems(userId, order.getId());
         return detail(userId, order.getId());
     }
 
@@ -107,9 +108,21 @@ public class OrderServiceImpl implements OrderService {
     }
 
     @Override
+    @Transactional
     public void cancel(Long userId, Long id) {
+        OrderInfo order = detail(userId, id);
         if (orderMapper.cancel(id, userId) == 0) {
             throw new BusinessException("订单状态不允许取消");
+        }
+        for (OrderItem item : order.getItems()) {
+            productMapper.increaseStock(item.getProductId(), item.getQuantity());
+        }
+    }
+
+    @Override
+    public void confirmReceive(Long userId, Long id) {
+        if (orderMapper.confirmReceive(id, userId) == 0) {
+            throw new BusinessException("订单状态不允许确认收货");
         }
     }
 }

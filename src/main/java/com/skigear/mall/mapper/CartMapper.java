@@ -28,4 +28,7 @@ public interface CartMapper {
 
     @Delete("delete from shopping_cart where user_id=#{userId} and product_id in (select product_id from order_item where order_id=#{orderId})")
     int deleteOrderedItems(@Param("userId") Long userId, @Param("orderId") Long orderId);
+
+    @Update("update shopping_cart set selected=#{selected},update_time=now() where id=#{id} and user_id=#{userId}")
+    int updateSelected(@Param("id") Long id, @Param("userId") Long userId, @Param("selected") Integer selected);
 }

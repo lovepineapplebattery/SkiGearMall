@@ -39,6 +39,7 @@ main
 | 4 | `feat: implement cart address and order workflow` | 购物车、地址和订单 | 已推送并合并到 `develop` |
 | 5 | `feat: add mysql schema and seed data` | MySQL 表结构、索引和初始化商品 | 已推送并合并到 `develop` |
 | 6 | `docs: complete project documents and collaboration record` | 项目文档、原型和协作记录 | 已推送并合并到 `develop` |
+| 7 | `feat: complete backend workflow and add tests` | 管理员订单/用户管理、订单状态补全、测试文档和自动化测试 | 本阶段完成后推送并合并 |
 
 ## 5. 标准协作流程
 
@@ -64,4 +65,5 @@ git push origin develop
 - 各功能分支均保留，便于查看每位成员的开发成果。
 - `develop` 作为集成分支，包含当前全部后端代码、数据库脚本和项目文档。
 - 集成前执行 `mvn test`，当前项目编译和测试生命周期通过。
+- 当前自动化测试共 3 项，覆盖 JWT 解析和商品服务核心校验。
 - 最终验收后将 `develop` 合并到 `main`。
