@@ -45,6 +45,16 @@ public class OrderServiceImpl implements OrderService {
         }
 
         BigDecimal total = BigDecimal.ZERO;
+        List<Product> products = new java.util.ArrayList<>();
+        for (ShoppingCart cart : carts) {
+            Product product = productMapper.findById(cart.getProductId());
+            if (product == null || product.getStatus() != Constants.PRODUCT_ON || product.getStock() < cart.getQuantity()) {
+                throw new BusinessException("商品库存不足或已下架：" + cart.getProductName());
+            }
+            products.add(product);
+            total = total.add(product.getPrice().multiply(BigDecimal.valueOf(cart.getQuantity())));
+        }
+
         OrderInfo order = new OrderInfo();
         String orderNo = LocalDateTime.now().format(DateTimeFormatter.ofPattern("yyyyMMddHHmmss"))
                 + UUID.randomUUID().toString().replace("-", "").substring(0, 6);
@@ -52,21 +62,20 @@ public class OrderServiceImpl implements OrderService {
         order.setUserId(userId);
         order.setAddressId(address.getId());
         order.setStatus(Constants.ORDER_PENDING_PAY);
+        order.setTotalAmount(total);
+        order.setPayAmount(total);
         order.setReceiverName(address.getReceiverName());
         order.setReceiverPhone(address.getReceiverPhone());
         order.setReceiverAddress(address.getProvince() + address.getCity() + address.getDistrict() + address.getDetailAddress());
 
         orderMapper.insertOrder(order);
-        for (ShoppingCart cart : carts) {
-            Product product = productMapper.findById(cart.getProductId());
-            if (product == null || product.getStock() < cart.getQuantity()) {
-                throw new BusinessException("商品库存不足：" + cart.getProductName());
-            }
+        for (int i = 0; i < carts.size(); i++) {
+            ShoppingCart cart = carts.get(i);
+            Product product = products.get(i);
             if (productMapper.decreaseStock(product.getId(), cart.getQuantity()) == 0) {
                 throw new BusinessException("商品库存不足：" + product.getName());
             }
             BigDecimal itemTotal = product.getPrice().multiply(BigDecimal.valueOf(cart.getQuantity()));
-            total = total.add(itemTotal);
             OrderItem item = new OrderItem();
             item.setOrderId(order.getId());
             item.setOrderNo(orderNo);
@@ -78,9 +87,6 @@ public class OrderServiceImpl implements OrderService {
             item.setTotalPrice(itemTotal);
             orderMapper.insertItem(item);
         }
-        order.setTotalAmount(total);
-        order.setPayAmount(total);
-        orderMapper.updateAmount(order);
         cartMapper.deleteOrderedItems(userId, order.getId());
         return detail(userId, order.getId());
     }
