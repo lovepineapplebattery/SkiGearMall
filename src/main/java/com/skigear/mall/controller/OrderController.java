@@ -43,4 +43,10 @@ public class OrderController {
         orderService.cancel(UserContext.getUserId(), id);
         return Result.success();
     }
+
+    @PutMapping("/{id}/receive")
+    public Result<Void> confirmReceive(@PathVariable Long id) {
+        orderService.confirmReceive(UserContext.getUserId(), id);
+        return Result.success();
+    }
 }

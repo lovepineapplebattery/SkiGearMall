@@ -25,4 +25,7 @@ public interface AddressMapper {
 
     @Delete("delete from user_address where id=#{id} and user_id=#{userId}")
     int delete(@Param("id") Long id, @Param("userId") Long userId);
+
+    @Update("update user_address set is_default=1,update_time=now() where id=#{id} and user_id=#{userId}")
+    int setDefault(@Param("id") Long id, @Param("userId") Long userId);
 }

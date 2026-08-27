@@ -38,4 +38,10 @@ public class AddressController {
         addressService.delete(UserContext.getUserId(), id);
         return Result.success();
     }
+
+    @PutMapping("/{id}/default")
+    public Result<Void> setDefault(@PathVariable Long id) {
+        addressService.setDefault(UserContext.getUserId(), id);
+        return Result.success();
+    }
 }

@@ -13,4 +13,6 @@ public interface CartService {
     void update(Long userId, Long id, Integer quantity);
 
     void delete(Long userId, Long id);
+
+    void updateSelected(Long userId, Long id, Integer selected);
 }

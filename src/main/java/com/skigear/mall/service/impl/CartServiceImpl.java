@@ -67,4 +67,11 @@ public class CartServiceImpl implements CartService {
             throw new BusinessException(404, "购物车商品不存在");
         }
     }
+
+    @Override
+    public void updateSelected(Long userId, Long id, Integer selected) {
+        if (selected == null || (selected != 0 && selected != 1) || cartMapper.updateSelected(id, userId, selected) == 0) {
+            throw new BusinessException("购物车选中状态不合法或商品不存在");
+        }
+    }
 }
