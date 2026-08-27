@@ -39,6 +39,9 @@ public interface ProductMapper {
     @Select("select p.*, c.name category_name from product p left join product_category c on p.category_id=c.id where p.id=#{id}")
     Product findById(Long id);
 
+    @Select("select p.*, c.name category_name from product p left join product_category c on p.category_id=c.id order by p.id desc")
+    List<Product> listAll();
+
     @Insert("""
         insert into product(category_id,name,brand,price,stock,sales,main_image,description,specification,target_user,status,create_time,update_time)
         values(#{categoryId},#{name},#{brand},#{price},#{stock},0,#{mainImage},#{description},#{specification},#{targetUser},#{status},now(),now())
@@ -56,6 +59,12 @@ public interface ProductMapper {
     @Update("update product set status=#{status},update_time=now() where id=#{id}")
     int updateStatus(@Param("id") Long id, @Param("status") Integer status);
 
+    @Delete("delete from product where id=#{id}")
+    int delete(Long id);
+
     @Update("update product set stock=stock-#{quantity}, sales=sales+#{quantity} where id=#{productId} and stock >= #{quantity}")
     int decreaseStock(@Param("productId") Long productId, @Param("quantity") Integer quantity);
+
+    @Update("update product set stock=stock+#{quantity}, sales=sales-#{quantity} where id=#{productId}")
+    int increaseStock(@Param("productId") Long productId, @Param("quantity") Integer quantity);
 }

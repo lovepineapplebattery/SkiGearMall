@@ -59,6 +59,15 @@ public class AddressServiceImpl implements AddressService {
         return address;
     }
 
+    @Override
+    public void setDefault(Long userId, Long id) {
+        if (addressMapper.findById(id, userId) == null) {
+            throw new BusinessException(404, "收货地址不存在");
+        }
+        addressMapper.clearDefault(userId);
+        addressMapper.setDefault(id, userId);
+    }
+
     private UserAddress convert(Long userId, Long id, AddressRequest request) {
         UserAddress address = new UserAddress();
         address.setId(id);

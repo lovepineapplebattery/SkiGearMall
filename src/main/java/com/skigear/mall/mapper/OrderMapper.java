@@ -24,6 +24,12 @@ public interface OrderMapper {
     @Select("select * from order_info where user_id=#{userId} order by id desc")
     List<OrderInfo> listByUserId(Long userId);
 
+    @Select("select * from order_info order by id desc")
+    List<OrderInfo> listAll();
+
+    @Select("select * from order_info where id=#{id}")
+    OrderInfo findByIdAdmin(Long id);
+
     @Select("select * from order_item where order_id=#{orderId} order by id")
     List<OrderItem> listItems(Long orderId);
 
@@ -32,4 +38,10 @@ public interface OrderMapper {
 
     @Update("update order_info set status=0,update_time=now() where id=#{id} and user_id=#{userId} and status=1")
     int cancel(@Param("id") Long id, @Param("userId") Long userId);
+
+    @Update("update order_info set status=3,ship_time=now(),update_time=now() where id=#{id} and status=2")
+    int ship(Long id);
+
+    @Update("update order_info set status=4,finish_time=now(),update_time=now() where id=#{id} and user_id=#{userId} and status=3")
+    int confirmReceive(@Param("id") Long id, @Param("userId") Long userId);
 }

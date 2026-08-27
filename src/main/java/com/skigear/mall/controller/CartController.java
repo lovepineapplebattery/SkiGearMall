@@ -39,4 +39,10 @@ public class CartController {
         cartService.delete(UserContext.getUserId(), id);
         return Result.success();
     }
+
+    @PutMapping("/{id}/selected")
+    public Result<Void> updateSelected(@PathVariable Long id, @RequestParam Integer selected) {
+        cartService.updateSelected(UserContext.getUserId(), id, selected);
+        return Result.success();
+    }
 }
